@@ -4,7 +4,8 @@ on: Push
 
 jobs: 
     first_job:
-         steps:
+        runs-on: ubuntu-latest
+        steps:
          - name: Welcome Message
            run: echo " My first woekflow actions"
 
@@ -14,4 +15,4 @@ jobs:
          - name: read files
            run: cat README.md
 
-           
+
