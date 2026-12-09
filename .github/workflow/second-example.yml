@@ -5,4 +5,6 @@ on: psuh
 jobs: 
    first-job: 
        runs-on: ubtuntu-latest
-       
+       steps: 
+        -name: welcome message
+         run: echo " my second example"
