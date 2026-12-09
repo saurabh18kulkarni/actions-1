@@ -1,0 +1,16 @@
+name: My First workflow
+
+on: push
+
+jobs:
+    first-job: 
+        runs-on: ubuntu-latest
+        steps:
+            - name: WElcome message
+              run: echo "my first action workflow"
+
+            - name: list files
+              run: ls 
+
+            - name: Read files
+              run: cat README.md
