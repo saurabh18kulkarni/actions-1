@@ -1,0 +1,8 @@
+name: second workflow example
+
+on: psuh 
+
+jobs: 
+   first-job: 
+       runs-on: ubtuntu-latest
+       
