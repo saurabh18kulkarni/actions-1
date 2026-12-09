@@ -1,0 +1,17 @@
+name: MY First Workflow
+
+on: Push
+
+jobs: 
+    first_job:
+         steps:
+         - name: Welcome Message
+           run: echo " My first woekflow actions"
+
+         - name: list files
+           run: ls 
+
+         - name: read files
+           run: cat README.md
+
+           
