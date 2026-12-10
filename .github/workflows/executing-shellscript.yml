@@ -1,0 +1,16 @@
+name: Executing shell script 
+
+on: push 
+
+jobs: 
+    ascii_jobs:
+        runs-on: ubuntu-latest
+        steps:
+            - name: checkout repo
+              uses: actions/checkout@v7
+
+            - name: List Repo Files
+              run: ls -ltra
+
+            - name: Executing shell script
+              run: 
