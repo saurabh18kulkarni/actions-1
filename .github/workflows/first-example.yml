@@ -15,6 +15,9 @@ jobs:
            ls -ltra
            cat README.md
 
+        - name: Generate ASCII Artwork
+          run: cowsay -f dragon " run for the cover ...i am the dragon" >> dragon.txt
+
 
       #  - name: list files
        #   run: ls
