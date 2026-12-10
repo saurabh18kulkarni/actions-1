@@ -13,6 +13,7 @@ jobs:
           run: ls -ltra
 
         - name: Executing shell script
-          run: ./ascii-script.sh
-          
+          run: |
+          chmod +X ./ascii-script.sh          
+          ./ascii-script.sh
         
