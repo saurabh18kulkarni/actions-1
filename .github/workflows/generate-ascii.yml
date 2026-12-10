@@ -13,7 +13,7 @@ jobs:
           run: sudo apt-get install cowsay 
 
         - name: Execute Cowsay CMD
-          run: cowsay -f dragon "Run for the dragon....i am the dragon" >> dragon.txt
+          run: cowsay -f horse "Run for the dragon....i am the dragon" >> dragon.txt
 
         - name: Test File Exists
           run: grep -i "dragon" dragon.txt
